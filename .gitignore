@@ -1,0 +1,8 @@
+data_index/
+.cache/
+*.npz
+*.pt
+__pycache__/
+*.jpg
+*.bmp
+*.wav
