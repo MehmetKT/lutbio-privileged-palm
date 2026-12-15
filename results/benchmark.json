@@ -1,0 +1,21 @@
+{
+ "cuda": {
+  "image_encoder_ms": 13.7,
+  "voice_encoder_ms_4s": 35.06,
+  "head_ms": 0.54,
+  "peak_gpu_mem_MB": 776.23
+ },
+ "cpu": {
+  "image_encoder_ms": 179.82,
+  "voice_encoder_ms_4s": 321.35,
+  "head_ms": 0.15
+ },
+ "params_M": {
+  "dinov2_vitb14": 85.7,
+  "wavlm_base_plus_sv": 101.1,
+  "head_image": 0.526,
+  "head_voice": 0.395
+ },
+ "template_bytes_per_modality": 1024,
+ "device": "NVIDIA RTX A6000"
+}
