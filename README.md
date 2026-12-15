@@ -4,7 +4,7 @@ YZM5110 practical project. Contact-based palmprint is used **only during trainin
 to improve a contactless verification system (contactless palm, face, voice, periocular, ear) that never
 sees a contact scanner at deployment.
 
-> Status: experiments complete (exploration seeds 0–9, confirmation seeds 10–19). Report and demo in progress.
+> Status: experiments complete (exploration seeds 0–9, confirmation seeds 10–19).
 
 ## Data access
 
