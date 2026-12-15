@@ -1,0 +1,6 @@
+encoder: vit_base_patch14_dinov2.lvd142m
+image_size: 224
+split_seed: 0
+n_train: 200
+n_val: 50
+bootstrap: 500
